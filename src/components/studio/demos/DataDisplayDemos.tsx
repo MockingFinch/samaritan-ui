@@ -1702,7 +1702,7 @@ function PopoverSpecimen() {
       index="49"
       name="Popover"
       category="DATA DISPLAY"
-      motionTag="0.5× aperture · portal collision"
+      motionTag="aperture reveal · portal collision"
       description="Portal-anchored floating card with a 2px crimson top beam, alloy title strip, click or hover triggers, viewport clamping, and controlled open state."
       code={`<Popover
   trigger="click"

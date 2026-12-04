@@ -66,7 +66,7 @@ function ModalSpecimen() {
       index="56"
       name="Modal"
       category="FEEDBACK"
-      motionTag="0.5× portal aperture · crimson top beam"
+      motionTag="portal aperture · crimson top beam"
       description="Accessible portal dialogs with institutional alloy header strip, keyboard Escape handling, backdrop blur, and async confirmLoading support."
       code={`<Modal
   open={open}
@@ -143,7 +143,7 @@ function DrawerSpecimen() {
       index="57"
       name="Drawer"
       category="FEEDBACK"
-      motionTag="0.5× pure GPU translate3d · 4-edge dock"
+      motionTag="pure GPU translate3d · 4-edge dock"
       description="Zero-layout-thrash slide-over workspace panel anchoring to right, left, top, or bottom edges for record inspection and side-by-side editing."
       code={`<Drawer
   open={open}
@@ -233,7 +233,7 @@ function MessageSpecimen() {
       index="58"
       name="Message (Toast)"
       category="FEEDBACK"
-      motionTag="0.5× top-center stack · GPU drain bar"
+      motionTag="top-center stack · GPU drain bar"
       description="Imperative global feedback notifications mounted automatically by ConfigProvider with semantic accents and auto-drain timing rails."
       code={`message.success("Deployment complete");
 message.warning("Rate limit reached 85%");
@@ -267,7 +267,7 @@ function NotificationSpecimen() {
       index="59"
       name="Notification"
       category="FEEDBACK"
-      motionTag="0.5× 4-corner alloy cards · action slots"
+      motionTag="4-corner alloy cards · action slots"
       description="Structured corner-stacked system notifications carrying telemetry codes, multi-line descriptions, and inline interactive action buttons."
       code={`notification.success({
   title: "Canary Promoted",
@@ -347,7 +347,7 @@ function AlertSpecimen() {
       index="60"
       name="Alert"
       category="FEEDBACK"
-      motionTag="0.5× smooth dismiss · optional hazard bar"
+      motionTag="smooth dismiss · optional hazard bar"
       description="Inline contextual status banners supporting info, success, warning, and error semantics, optional action triggers, and critical hazard striping."
       code={`<Alert
   type="warning"
@@ -408,7 +408,7 @@ function PopconfirmSpecimen() {
       index="61"
       name="Popconfirm"
       category="FEEDBACK"
-      motionTag="0.5× anchored aperture confirmation"
+      motionTag="anchored aperture confirmation"
       description="Lightweight inline confirmation popover preventing accidental destructive operations without disrupting context with a full modal."
       code={`<Popconfirm
   title="Revoke production API key?"
@@ -463,7 +463,7 @@ function ProgressSpecimen() {
       index="62"
       name="Progress"
       category="FEEDBACK"
-      motionTag="0.5× hatched fill · segmented & radial SVG"
+      motionTag="hatched fill · segmented & radial SVG"
       description="Hatched linear bars, discrete segmented step rails, circular rings, and dashboard telemetry gauges with tabular percentage readouts."
       code={`<Progress percent={68} status="active" label="CLUSTER SYNC" />
 <Progress percent={68} steps={12} />
@@ -865,7 +865,7 @@ function SamaritanVoiceSpecimen() {
                   <CheckCircle2 className="w-3.5 h-3.5 text-[var(--sam-success)]" />
                   <span>GPU Clip-Path Expansion</span>
                 </div>
-                Reveals contextual panels with a surgical crimson razor line at 0.5× cadence.
+                Reveals contextual panels with a surgical crimson razor line and crisp GPU motion.
               </div>
             </ApertureReveal>
           </div>

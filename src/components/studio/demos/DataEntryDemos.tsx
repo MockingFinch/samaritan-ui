@@ -399,7 +399,7 @@ function AutoCompleteSpecimen() {
       index="20"
       name="AutoComplete"
       category="DATA ENTRY"
-      motionTag="0.5× aperture · live highlight"
+      motionTag="aperture reveal · live highlight"
       description="Live-filtered suggestion combobox with grouped sections, substring match highlighting, full keyboard arrow navigation, and freeform input support."
       code={`<AutoComplete
   options={SERVICE_SUGGESTIONS}
@@ -519,7 +519,7 @@ function SelectSpecimen() {
       index="21"
       name="Select"
       category="DATA ENTRY"
-      motionTag="0.5× aperture · animated tags"
+      motionTag="aperture reveal · animated tags"
       description="Single, grouped, searchable, and multi-tag dropdown picker with keyboard navigation, overflow counters, disabled option rows, and recessed dark wells."
       code={`<Select
   showSearch
@@ -1172,7 +1172,7 @@ function DatePickerSpecimen() {
       index="28"
       name="DatePicker"
       category="DATA ENTRY"
-      motionTag="0.5× aperture · ISO UTC math"
+      motionTag="aperture reveal · ISO UTC math"
       description="SSR-safe ISO DatePicker and dual-pane hover-preview RangePicker with month/year navigation, TODAY shortcut, and disabled-date guardrails."
       code={`<DatePicker value={releaseDate} onChange={setReleaseDate} min="2026-12-01" />
 <RangePicker value={auditWindow} onChange={setAuditWindow} />`}
@@ -1226,7 +1226,7 @@ function TimePickerSpecimen() {
       index="29"
       name="TimePicker"
       category="DATA ENTRY"
-      motionTag="0.5× aperture · 3-column scroll"
+      motionTag="aperture reveal · 3-column scroll"
       description="Precision 2- or 3-column scrollable time selector with configurable hour/minute/second steps, keyboard arrow stepping, and instant NOW shortcut."
       code={`<TimePicker value={backupTime} onChange={setBackupTime} minuteStep={5} />
 <TimePicker value={digestTime} onChange={setDigestTime} showSeconds={false} minuteStep={15} />`}
@@ -1281,7 +1281,7 @@ function ColorPickerSpecimen() {
       index="30"
       name="ColorPicker"
       category="DATA ENTRY"
-      motionTag="0.5× aperture · swatch spring"
+      motionTag="aperture reveal · swatch spring"
       description="Institutional swatch matrix with custom hex entry, native color fine-tuner pipette, one-click clipboard copy, and compact icon-only mode."
       code={`<ColorPicker value={brandAccent} onChange={setBrandAccent} showText />
 <ColorPicker value={statusTint} onChange={setStatusTint} showText={false} />`}
@@ -1354,7 +1354,7 @@ function MentionsSpecimen() {
       index="31"
       name="Mentions"
       category="DATA ENTRY"
-      motionTag="0.5× aperture · caret trigger"
+      motionTag="aperture reveal · caret trigger"
       description="Caret-aware @ mention textarea opening a filtered candidate popover with role badges, keyboard selection, and automatic cursor restoration."
       code={`<Mentions
   options={TEAM_MENTIONS}
@@ -1538,7 +1538,7 @@ function TreeSelectSpecimen() {
       index="33"
       name="TreeSelect"
       category="DATA ENTRY"
-      motionTag="0.5× aperture · expandable hierarchy"
+      motionTag="aperture reveal · expandable hierarchy"
       description="Expandable hierarchical tree nested inside a searchable single or multi-select combobox with auto-expansion of matching search branches."
       code={`<TreeSelect
   treeData={ORG_TREE_DATA}

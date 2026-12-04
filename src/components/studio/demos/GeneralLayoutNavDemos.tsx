@@ -94,7 +94,7 @@ function ButtonSpecimen() {
       index="01"
       name="Button"
       category="GENERAL"
-      motionTag="0.5× tactile spring · 120fps press"
+      motionTag="tactile spring · 120fps press"
       description="Seven action variants covering surgical crimson primary, machined alloy default, inverse obsidian, dashed, ghost, text, and link styles—plus danger hazard bars, reticle spinners, and attached ButtonGroups."
       code={`<Button variant="primary" icon={<Rocket className="w-3.5 h-3.5" />}>Deploy Release</Button>
 <Button variant="default">Inspect Diff</Button>
@@ -246,7 +246,7 @@ function FloatButtonSpecimen() {
       index="03"
       name="FloatButton"
       category="GENERAL"
-      motionTag="0.5× staggered group · scroll-aware BackTop"
+      motionTag="staggered dock · scroll-aware BackTop"
       description="Floating corner action triggers, expandable FloatButtonGroup tool docks, and scroll-aware BackTop rendered inside a bounded preview viewport."
       code={`<FloatButtonGroup trigger="click" type="primary" icon={<Plus />}>
   <FloatButton icon={<HelpCircle />} tooltip="Help Center" />
@@ -564,7 +564,7 @@ function LayoutSpecimen() {
       index="08"
       name="Layout"
       category="LAYOUT"
-      motionTag="0.5× GPU collapsible Sider"
+      motionTag="GPU collapsible Sider"
       description="Complete enterprise application shell composing Header, collapsible Sider with SiderContext, scrollable Content, and Footer."
       code={`<Layout hasSider>
   <Sider collapsible collapsed={collapsed} onCollapse={setCollapsed}>...</Sider>
@@ -803,7 +803,7 @@ function TabsSpecimen() {
       index="11"
       name="Tabs"
       category="NAVIGATION"
-      motionTag="0.5× layoutId gliding beam + ▲"
+      motionTag="layoutId gliding beam + ▲"
       description="Shared-layout animated underline tabs with signature crimson indicator triangle, structured alloy card tabs, and editable multi-document tabs."
       code={`<Tabs
   defaultActiveKey="policy"
@@ -912,7 +912,7 @@ function MenuSpecimen() {
       index="12"
       name="Menu"
       category="NAVIGATION"
-      motionTag="0.5× accordion submenus · layout rail"
+      motionTag="accordion submenus · layout rail"
       description="Horizontal top bars and nested collapsible inline navigation menus with badge slots, group dividers, and danger actions."
       code={`<Menu mode="horizontal" selectedKey={key} onSelect={setKey} items={items} />
 <Menu mode="inline" inlineCollapsed={collapsed} defaultOpenKeys={["compute"]} items={inlineItems} />`}
@@ -989,7 +989,7 @@ function DropdownSpecimen() {
       index="13"
       name="Dropdown"
       category="NAVIGATION"
-      motionTag="0.5× aperture reveal · keyboard shortcuts"
+      motionTag="aperture reveal · keyboard shortcuts"
       description="Click or hover anchored action menus supporting group headers, shortcut hints, icons, dividers, and destructive actions."
       code={`<Dropdown trigger="click" menu={{ items, onClick: handleAction }}>
   <Button icon={<ChevronDown className="w-3.5 h-3.5" />} iconPosition="end">
@@ -1071,7 +1071,7 @@ function StepsSpecimen() {
       index="15"
       name="Steps"
       category="NAVIGATION"
-      motionTag="0.5× animated progress beam"
+      motionTag="animated progress beam"
       description="Interactive horizontal and vertical multi-stage workflow steppers with animated connector beams, error state overrides, and clickable step navigation."
       code={`<Steps
   current={current}

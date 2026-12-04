@@ -111,7 +111,7 @@ export default function FoundationsPage() {
             FOUNDATIONS
           </span>
           <span className="sam-font-telemetry text-[11px] tracking-[0.1em] uppercase text-[var(--sam-text-secondary)]">
-            DUAL-POLARITY TOKENS · 6PX CONCENTRIC GEOMETRY · 0.5× GPU MOTION
+            DUAL-POLARITY TOKENS · CORNER GEOMETRY · TYPOGRAPHY · MOTION PHYSICS
           </span>
         </div>
         <h1 className="sam-font-display text-3xl sm:text-4xl font-semibold tracking-[0.08em] uppercase text-[var(--sam-text-primary)]">
@@ -184,7 +184,7 @@ export default function FoundationsPage() {
       <section className="mb-12">
         <h2 className="sam-font-display text-base font-semibold tracking-[0.12em] uppercase text-[var(--sam-text-primary)] flex items-center gap-2 mb-4">
           <span className="w-2 h-2 rounded-[2px] bg-[var(--sam-accent)] inline-block" />
-          02 // CANONICAL CONCENTRIC CORNER SCALE (4PX · 6PX · 8PX · 10PX)
+          02 // CORNER RADIUS SCALE (4PX · 6PX · 8PX · 10PX)
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -281,7 +281,7 @@ export default function FoundationsPage() {
       <section>
         <h2 className="sam-font-display text-base font-semibold tracking-[0.12em] uppercase text-[var(--sam-text-primary)] flex items-center gap-2 mb-4">
           <span className="w-2 h-2 rounded-[2px] bg-[var(--sam-accent)] inline-block" />
-          04 // LOCKED 0.5× GPU MOTION SPECIFICATION
+          04 // GPU-COMPOSITED MOTION SPECIFICATION
         </h2>
 
         <div className="overflow-x-auto rounded-[var(--sam-radius-md)] border border-[var(--sam-border)] bg-[var(--sam-bg-surface)]">

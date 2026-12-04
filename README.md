@@ -6,28 +6,26 @@
 
 # SAMARITAN UI
 
-### Precision Enterprise React & Next.js Component Library
+### Enterprise React & Next.js Component Library with Signature Motion
 
-**67 Ant-Design-scale components forged with dual-polarity contrast, concentric 6px machined geometry, and silky 0.5× GPU-composited motion.**
+**67 production-ready components inspired by the precision visual language of *Person of Interest*'s Samaritan—crafted for real-world apps with fluid GPU motion and effortless Clinical Light & Obsidian Dark themes.**
 
 <p>
   <a href="https://mockingfinch.github.io/samaritan-ui/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-E5161B?style=flat-square&labelColor=141923" alt="Live Demo on GitHub Pages" /></a>
-  <img src="https://img.shields.io/badge/Modules-67%20Components-E5161B?style=flat-square&labelColor=141923" alt="67 Modules" />
+  <img src="https://img.shields.io/badge/Components-67%20Modules-E5161B?style=flat-square&labelColor=141923" alt="67 Modules" />
   <img src="https://img.shields.io/badge/React-19-F3F5F8?style=flat-square&labelColor=141923" alt="React 19" />
   <img src="https://img.shields.io/badge/Next.js-15-F3F5F8?style=flat-square&labelColor=141923" alt="Next.js 15" />
   <img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&labelColor=141923" alt="TypeScript Strict" />
-  <img src="https://img.shields.io/badge/Motion-Framer%20Motion%2012-10B981?style=flat-square&labelColor=141923" alt="Framer Motion 12" />
   <img src="https://img.shields.io/badge/License-MIT-94A3B8?style=flat-square&labelColor=141923" alt="MIT License" />
 </p>
 
 <p>
   <a href="https://mockingfinch.github.io/samaritan-ui/"><strong>Live Studio Demo</strong></a> &nbsp;·&nbsp;
-  <a href="#motion-choreography-in-action"><strong>Live Motion</strong></a> &nbsp;·&nbsp;
-  <a href="#why-samaritan-ui"><strong>Why Samaritan</strong></a> &nbsp;·&nbsp;
-  <a href="#enterprise-application-templates"><strong>Enterprise Templates</strong></a> &nbsp;·&nbsp;
+  <a href="#motion-choreography-in-action"><strong>Motion Showcase</strong></a> &nbsp;·&nbsp;
+  <a href="#why-samaritan-ui"><strong>Highlights</strong></a> &nbsp;·&nbsp;
+  <a href="#enterprise-application-templates"><strong>App Templates</strong></a> &nbsp;·&nbsp;
   <a href="#complete-67-module-catalog"><strong>67 Components</strong></a> &nbsp;·&nbsp;
-  <a href="#quick-start"><strong>Quick Start</strong></a> &nbsp;·&nbsp;
-  <a href="./docs/architecture.md"><strong>Architecture</strong></a>
+  <a href="#quick-start"><strong>Quick Start</strong></a>
 </p>
 
 <br />
@@ -44,26 +42,26 @@
 
 ## Why Samaritan UI?
 
-Most design systems force a painful trade-off: **generic enterprise kits** that feel stiff and forgettable, or **flashy demo libraries** that fall apart the moment you need a sortable data grid, a multi-step validating form, or a dark mode readable for eight hours straight.
+Most UI libraries force a compromise: **generic enterprise kits** that make every product look identical, or **stylish demo packs** that fall apart the moment you need a sortable data grid, a multi-step validating form, or a dark mode readable for eight hours straight.
 
-**Samaritan UI** bridges both worlds. Inspired by the crisp institutional geometry and kinetic precision of *Person of Interest*'s Samaritan visual language—and re-engineered from first principles for real commercial web software—it ships everything you need to build full-scale SaaS consoles, developer platforms, financial dashboards, and internal tools out of the box.
+**Samaritan UI** gives you both unmistakable character and full commercial depth. Inspired by the crisp architectural framing and kinetic precision of *Person of Interest*'s Samaritan—re-imagined for approachable everyday software—it ships everything teams need to build SaaS consoles, developer platforms, financial dashboards, and internal tools without stitching together a dozen disparate libraries.
 
-| Pillar | What You Get in Production |
+| Highlight | Built for Real-World Products |
 | :--- | :--- |
-| **67 Complete Modules** | Full Ant-Design-scale breadth across 7 domains: enterprise `Table`, `Form` + `useForm`, `DatePicker`/`RangePicker`, `Cascader`, `TreeSelect`, `Transfer`, `Calendar`, `Tour`, `Modal`, `Drawer`, `Notification`, and `Toast`. |
-| **Fluid 0.5× GPU Motion — Both Ways** | Crisp ease-out entrances (`100–210ms`) paired with calibrated symmetric exits (`150–200ms`, `cubic-bezier(0.4, 0, 0.2, 1)`) and zero-overshoot springs—so closing every drawer, modal, menu, notification, alert, and floating dock feels just as tactile as opening it. |
-| **Fatigue-Free Dual Polarity** | Instant **Clinical Light** ↔ **Obsidian Dark** switching powered by CSS variables. Obsidian Dark uses a 5-tier luminance ladder with recessed input wells, `>= 3.2:1` WCAG non-text borders, and split luminous crimson text (`#FF5459`, ~5.9:1 AA). |
-| **Concentric 6px Machined Corners** | Approachable yet unmistakable: locked `4px / 6px / 8px / 10px` concentric geometry (`outerRadius = innerRadius + inset`) paired with **Chakra Petch** display headers, **IBM Plex Sans** UI copy, and tabular **IBM Plex Mono** telemetry. |
-| **Zero-Clipping Floating Portals** | Every picker, select, cascader, dropdown, and confirmation popover renders via a shared viewport-clamped portal (`z-[75]`) with automatic top/bottom flip—never clipped inside cards, modals, drawers, or scroll containers. |
+| **67 Production Components** | Complete enterprise breadth across 7 domains—including sortable/expandable `Table`, `Form` + `useForm` validation, `DatePicker`/`RangePicker`, `Cascader`, `TreeSelect`, `Transfer`, `Calendar`, `Tour`, `Modal`, `Drawer`, `Notification`, and `Toast`. |
+| **Fluid Motion, Opening & Closing** | Every hover, spring shuttle, staggered dock, slide-over drawer, modal, alert, and corner notification runs strictly on GPU transforms and opacity—delivering immediate, tactile choreography in both directions while honoring `prefers-reduced-motion`. |
+| **Clinical Light & Obsidian Dark** | Switch your entire app between crisp Clinical Light and high-contrast Obsidian Dark through a single `<ConfigProvider>`. Carefully tiered dark surfaces, recessed input fields, and WCAG-verified contrast keep dense dashboards comfortable all day. |
+| **Zero-Clipping Floating Portals** | Pickers, selects, cascaders, dropdowns, and confirmation popovers render through a viewport-aware portal with automatic collision flipping—so menus stay clean and accessible inside cards, modals, drawers, and scrollable tables. |
+| **Interactive Studio & App Blueprints** | Explore every component live with `⌘K` search, copyable TSX snippets, and three complete real-world application templates ready to adapt into your own codebase. |
 
 ---
 
 ## Motion Choreography in Action
 
-Every interaction runs strictly on GPU-composited transforms and opacity, respects OS `prefers-reduced-motion`, and preserves smooth velocity on rapid clicks.
+Motion in Samaritan UI is purposeful, interruptible, and tuned for high-frequency workflows—never sluggish, never abrupt.
 
 ### 1. Dual-Polarity Workbench, Shared-Layout Springs & Overlays
-*Instant Clinical ↔ Obsidian switching, `Segmented` shuttle, shared-`layoutId` `Tabs` baseline + `▲`, corner `Notification` precision beam, pure-GPU `Drawer`, and portal `Modal` + `Toast`.*
+*Instant Clinical ↔ Obsidian switching, `Segmented` shuttle, shared-layout `Tabs` indicator, corner `Notification` slide with precision accent beam, GPU `Drawer`, and portal `Modal` + `Toast`.*
 
 <div align="center">
   <img src="./docs/assets/motion-core.gif" alt="Samaritan UI Core Motion Reel — Theme Switching, Tabs, Switch, Notification, Drawer, and Modal" width="100%" />
@@ -71,8 +69,8 @@ Every interaction runs strictly on GPU-composited transforms and opacity, respec
 
 <br />
 
-### 2. Micro-Interactions, Command Search & Presence Lifecycles
-*`FloatButtonGroup` bottom-to-top bloom & staggered downward fold, `⌘K` Command Palette jump across all 67 modules, 4-corner `Notification` slide-in/slide-out, and `Alert` height-collapse dismiss.*
+### 2. Micro-Interactions, Command Search & Smooth Dismissals
+*`FloatButtonGroup` staggered bloom & downward fold, `⌘K` Command Palette jump across all 67 modules, 4-corner `Notification` slide-in/slide-out, and `Alert` height-collapse dismiss.*
 
 <div align="center">
   <img src="./docs/assets/motion-components.gif" alt="Samaritan UI Component Choreography — FloatButtonGroup, Command Palette, Notifications, and Alert Collapse" width="100%" />
@@ -81,7 +79,7 @@ Every interaction runs strictly on GPU-composited transforms and opacity, respec
 <br />
 
 ### 3. Full-Scale Enterprise Product Workflows
-*Expandable `Table` rows, slide-over GPU `Drawer` record editor, 3-step `Provisioning Wizard` (`Steps` beam + `Transfer`), and `Governance Hub` (`Calendar` compliance gates + spotlight `Tour`).*
+*Expandable `Table` rows, slide-over GPU `Drawer` record editor, 3-step `Provisioning Wizard` (`Steps` animated beam + `Transfer`), and `Governance Hub` (`Calendar` compliance gates + spotlight `Tour`).*
 
 <div align="center">
   <img src="./docs/assets/motion-templates.gif" alt="Samaritan UI Enterprise Templates — Cloud Ops Console, Provisioning Wizard, and Governance Hub" width="100%" />
@@ -91,7 +89,7 @@ Every interaction runs strictly on GPU-composited transforms and opacity, respec
 
 ## Enterprise Application Templates
 
-The included interactive studio ships **three complete commercial application blueprints** assembled purely from Samaritan UI modules—proving density, keyboard flow, and visual hierarchy at production scale.
+The live studio includes **three end-to-end commercial application templates** built purely from Samaritan UI components—demonstrating real information density, keyboard navigation, and cross-component harmony.
 
 <table>
   <tr>
@@ -113,13 +111,13 @@ The included interactive studio ships **three complete commercial application bl
       <img src="./docs/assets/components-catalog.png" alt="Interactive 67-Module Component Studio" width="100%" />
       <br />
       <strong>Interactive 67-Module Studio (<code>/components</code>)</strong><br />
-      <sub>Live previews, <code>LIVE / TSX</code> code toggle with one-click copy, sticky category index, instant keyword filter, global <code>SM / MD / LG</code> density control, and <code>⌘K</code> quick jump.</sub>
+      <sub>Live interactive previews, <code>LIVE / TSX</code> code toggle with one-click copy, sticky category index, instant keyword filter, global <code>SM / MD / LG</code> density control, and <code>⌘K</code> quick jump.</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./docs/assets/foundations-tokens.png" alt="Dual-Polarity Design Tokens & System Specification" width="100%" />
       <br />
       <strong>Design Tokens &amp; Foundations (<code>/foundations</code>)</strong><br />
-      <sub>Click-to-copy Clinical &amp; Obsidian semantic variables, concentric <code>4px / 6px / 8px / 10px</code> corner anatomy, 3-font typography scale, and locked 0.5× motion specifications.</sub>
+      <sub>Click-to-copy Clinical &amp; Obsidian semantic variables, corner geometry scale, 3-font typography hierarchy, and GPU motion specifications.</sub>
     </td>
   </tr>
 </table>
@@ -128,7 +126,7 @@ The included interactive studio ships **three complete commercial application bl
 
 ## Quick Start
 
-Run the full interactive documentation studio, component workbench, and enterprise templates locally in under a minute:
+Try the live preview directly at **[mockingfinch.github.io/samaritan-ui](https://mockingfinch.github.io/samaritan-ui/)**, or run the full studio locally in under a minute:
 
 ```bash
 git clone https://github.com/MockingFinch/samaritan-ui.git
@@ -137,22 +135,20 @@ pnpm install
 pnpm dev
 ```
 
-Open **`http://localhost:3000`** (or build for production with `pnpm typecheck && pnpm build && pnpm start -p 3088`).
-
-### Explore the 4 Studio Routes
+Open **`http://localhost:3000`** to explore all four interactive routes:
 
 | Route | Purpose |
 | :--- | :--- |
-| **`/`** | Executive overview, live Release Control composite preview, and 7-category catalog entry grid |
-| **`/components`** | Interactive workbench for all **67 modules** with `LIVE` / `TSX` switcher, category pills, and search |
+| **`/`** | Overview, live Release Control workbench, and 7-category catalog entry grid |
+| **`/components`** | Interactive playground for all **67 modules** with `LIVE` / `TSX` toggle, category filters, and search |
 | **`/templates`** | Full-scale **Cloud Operations Console**, **Provisioning & Access Wizard**, and **Governance & Audit Hub** |
-| **`/foundations`** | Dual-polarity token copier, concentric corner spec, typography scale, and motion physics reference |
+| **`/foundations`** | Dual-polarity color token copier, corner scale, typography hierarchy, and motion reference |
 
 ---
 
 ## Clean Developer Ergonomics
 
-Wrap your app once with `<ConfigProvider>`—every component automatically inherits polarity (`clinical` / `obsidian`), density (`sm` / `md` / `lg`), reduced-motion accessibility, and global toast/notification portals.
+Wrap your app once with `<ConfigProvider>`—every component automatically inherits theme (`clinical` / `obsidian`), density (`sm` / `md` / `lg`), reduced-motion accessibility, and global toast/notification viewports.
 
 ```tsx
 "use client";
@@ -224,7 +220,7 @@ export function ReleasePolicyForm() {
 
 ## Complete 67-Module Catalog
 
-Every component is written in strict TypeScript (`"use client"`, zero `any`, SSR/hydration-safe) and re-exported from [`src/design-system/index.ts`](./src/design-system/index.ts).
+Every component is written in strict TypeScript (`"use client"`, zero `any`, SSR/hydration-safe) and exported from [`src/design-system/index.ts`](./src/design-system/index.ts).
 
 | # | Category | Count | Included Components & Sub-Components |
 | :-: | :--- | :-: | :--- |
@@ -240,8 +236,8 @@ Every component is written in strict TypeScript (`"use client"`, zero `any`, SSR
 
 ## Documentation & Engineering Specs
 
-- [**Architecture & Engineering Decisions**](./docs/architecture.md) — Dual-polarity contrast ladder, concentric corner math, asymmetric exit physics, floating portal architecture, and SSR/Next.js 15 safety.
-- [**Broadcast Visual & Motion Study**](./docs/design-system-study.md) — Frame-by-frame motion and visual grammar study translating institutional VFX principles into ergonomic everyday web UI.
+- [**Architecture & Engineering Decisions**](./docs/architecture.md) — Dual-polarity token system, surface elevation ladder, motion physics, floating portal architecture, and Next.js 15 static-export safety.
+- [**Visual & Motion Design Study**](./docs/design-system-study.md) — Visual grammar and motion cadence study translating institutional interface craft into ergonomic web software.
 
 ---
 
@@ -249,7 +245,7 @@ Every component is written in strict TypeScript (`"use client"`, zero `any`, SSR
 
 - **Framework:** Next.js 15 (App Router) · React 19 · TypeScript 5.7 (strict)
 - **Styling:** Tailwind CSS v4 · Semantic CSS Custom Properties (`[data-sam-theme]`)
-- **Motion & Audio:** Framer Motion 12 · Pure Web Audio API optional tactile clicks
+- **Motion & Audio:** Framer Motion 12 · Pure Web Audio API optional tactile feedback
 - **Typography & Icons:** `Chakra Petch` · `IBM Plex Sans` · `IBM Plex Mono` · `Share Tech Mono` · Lucide React
 
 ## License

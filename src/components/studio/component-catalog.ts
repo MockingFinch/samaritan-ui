@@ -120,7 +120,7 @@ export const COMPONENT_CATALOG: CatalogEntry[] = [
   { id: "timeline", name: "Timeline", category: "data-display", summary: "Vertical & alternate audit feed with pending pulse" },
   { id: "tag", name: "Tag", category: "data-display", summary: "Semantic, closable, CheckableTag & bracket/slash pills" },
   { id: "badge", name: "Badge", category: "data-display", summary: "Count pills, pulsing status dots & corner Ribbon" },
-  { id: "avatar", name: "Avatar", category: "data-display", summary: "6px machined avatars, status dot & AvatarGroup" },
+  { id: "avatar", name: "Avatar", category: "data-display", summary: "Machined square avatars, status dot & AvatarGroup" },
   { id: "list", name: "List", category: "data-display", summary: "Structured rows, grid lists & ListItemMeta" },
   { id: "popover", name: "Popover", category: "data-display", summary: "Rich aperture floating panel with alloy title strip" },
   { id: "tooltip", name: "Tooltip", category: "data-display", summary: "90ms ultra-snappy inverse hover/focus tooltip" },

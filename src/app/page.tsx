@@ -71,7 +71,7 @@ export default function OverviewPage() {
                 COMPLETE SYSTEM // {COMPONENT_CATALOG.length} MODULES
               </span>
               <span className="sam-font-telemetry text-[11px] tracking-[0.1em] uppercase text-[var(--sam-text-secondary)]">
-                6PX CONCENTRIC GEOMETRY · 0.5× GPU MOTION · CLINICAL &amp; OBSIDIAN
+                CLINICAL LIGHT &amp; OBSIDIAN DARK · GPU-COMPOSITED MOTION · STRICT TYPESCRIPT
               </span>
             </div>
 
@@ -79,8 +79,8 @@ export default function OverviewPage() {
               SAMARITAN DESIGN SYSTEM
             </h1>
             <p className="mt-3.5 max-w-2xl text-sm sm:text-[15px] text-[var(--sam-text-secondary)] leading-relaxed">
-              A complete Ant-Design-scale React &amp; Next.js component library engineered for large-scale web products—unifying{" "}
-              <em>Person of Interest</em>&apos;s institutional alloy framing and surgical crimson signals with approachable 6px concentric corners, contrast-calibrated Obsidian Dark mode, and crisp 0.5× compositor-thread motion.
+              A complete React &amp; Next.js component library engineered for large-scale web products—bringing{" "}
+              <em>Person of Interest</em>&apos;s institutional clarity, high-contrast dual themes, and fluid GPU-composited motion to 67 accessible everyday components.
             </p>
           </div>
 
@@ -113,11 +113,11 @@ export default function OverviewPage() {
           </Card>
           <Card size="sm">
             <Statistic
-              title="Motion Latency"
-              value={120}
+              title="Motion Cadence"
+              value={140}
               suffix="ms"
               trend="flat"
-              trendValue="0.5× Locked GPU"
+              trendValue="GPU Composited"
             />
           </Card>
           <Card size="sm">

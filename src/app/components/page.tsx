@@ -171,7 +171,7 @@ function ComponentsCatalogView() {
               Interactive Component Library
             </h1>
             <p className="text-sm text-[var(--sam-text-secondary)] max-w-2xl">
-              Every module is live, interactive, keyboard accessible, and verified across Clinical Light and Obsidian Dark polarities with locked 6px concentric corners and 0.5× GPU motion.
+              Every module is live, interactive, keyboard accessible, and tuned for fluid GPU-composited motion across both Clinical Light and Obsidian Dark themes.
             </p>
           </div>
 
