@@ -11,6 +11,7 @@
 **67 Ant-Design-scale components forged with dual-polarity contrast, concentric 6px machined geometry, and silky 0.5× GPU-composited motion.**
 
 <p>
+  <a href="https://mockingfinch.github.io/samaritan-ui/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-E5161B?style=flat-square&labelColor=141923" alt="Live Demo on GitHub Pages" /></a>
   <img src="https://img.shields.io/badge/Modules-67%20Components-E5161B?style=flat-square&labelColor=141923" alt="67 Modules" />
   <img src="https://img.shields.io/badge/React-19-F3F5F8?style=flat-square&labelColor=141923" alt="React 19" />
   <img src="https://img.shields.io/badge/Next.js-15-F3F5F8?style=flat-square&labelColor=141923" alt="Next.js 15" />
@@ -20,6 +21,7 @@
 </p>
 
 <p>
+  <a href="https://mockingfinch.github.io/samaritan-ui/"><strong>Live Studio Demo</strong></a> &nbsp;·&nbsp;
   <a href="#motion-choreography-in-action"><strong>Live Motion</strong></a> &nbsp;·&nbsp;
   <a href="#why-samaritan-ui"><strong>Why Samaritan</strong></a> &nbsp;·&nbsp;
   <a href="#enterprise-application-templates"><strong>Enterprise Templates</strong></a> &nbsp;·&nbsp;
